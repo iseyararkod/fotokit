@@ -1,0 +1,29 @@
+{
+  "name": "Fotokit",
+  "short_name": "Fotokit",
+  "description": "Fotoğrafı e-Devlet, başvuru ve WhatsApp için küçült; vesikalık kırp, TC no ve yüzleri kapat, PDF yap. Fotoğraf cihazdan çıkmaz.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#1c1c1a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
